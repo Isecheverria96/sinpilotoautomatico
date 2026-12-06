@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guía del Método | Sin Piloto Automático</title>
+<meta name="description" content="Guía práctica de 7 días para dejar el piloto automático y retomar el control de tus hábitos y tu disciplina. Pago único de $28.67.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://sinpilotoautomatico.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PA">
+<meta property="og:site_name" content="Sin Piloto Automático">
+<meta property="og:title" content="Guía del Método: 7 días para dejar el piloto automático">
+<meta property="og:description" content="Un paso por día para retomar el control de tus hábitos y tu disciplina. Pago único de $28.67.">
+<meta property="og:url" content="https://sinpilotoautomatico.com/">
+<meta name="theme-color" content="#1b140f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b140f'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f2a33a'/%3E%3C/svg%3E">
+<style>[hidden]{display:none!important}img{max-width:100%}html{background:#1b140f}body{margin:0}</style>
+</head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+  :root {
+    --bg: #1b140f; --surface: #261c15; --fg: #f3ebe1; --muted: #b3a595;
+    --accent: #f2a33a; --on-accent: #1b140f; --line: #3a2c21;
+    --display: "Anton", Impact, "Arial Narrow", sans-serif;
+    --text: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+      --bg: #faf4ea; --surface: #f1e6d4; --fg: #231a12; --muted: #6a5a49;
+      --accent: #b45f06; --on-accent: #fffaf1; --line: #dccdb6; color-scheme: light;
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #faf4ea; --surface: #f1e6d4; --fg: #231a12; --muted: #6a5a49;
+    --accent: #b45f06; --on-accent: #fffaf1; --line: #dccdb6; color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--fg); font-family: var(--text); font-size: 1.0625rem; line-height: 1.55;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0 88px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; min-width: 0; }
+  section { padding-block: 40px; border-top: 1px solid var(--line); }
+  h1, h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; line-height: 1.02; text-wrap: balance; margin: 0 0 14px; }
+  h1 { font-size: clamp(2.6rem, 11vw, 4.6rem); }
+  h2 { font-size: clamp(1.9rem, 7vw, 2.6rem); }
+  p { margin: 0 0 14px; max-width: 62ch; }
+  .hl { color: var(--accent); }
+  .eyebrow { font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; color: var(--accent); margin: 0 0 10px; }
+  .hero { padding-top: 32px; border-top: 0; }
+  .lead { font-size: 1.2rem; color: var(--fg); }
+  .btn {
+    display: inline-block; width: 100%; max-width: 420px; text-align: center; text-decoration: none; cursor: pointer; border: 0;
+    background: var(--accent); color: var(--on-accent); font-family: var(--text); font-weight: 700; font-size: 1.15rem;
+    padding: 17px 22px; border-radius: 8px;
+  }
+  .btn:hover { filter: brightness(1.08); }
+  .btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+  .price-line { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 20px 0 14px; }
+  .price { font-family: var(--display); font-size: 3.4rem; line-height: 1; color: var(--accent); }
+  .per { color: var(--muted); }
+  .micro { color: var(--muted); font-size: .92rem; margin: 12px 0 0; }
+  a { color: var(--accent); }
+  ul.list { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 12px; max-width: 62ch; }
+  ul.list li { padding-left: 30px; position: relative; }
+  ul.list li::before { content: "✕"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  ul.list.yes li::before { content: "✓"; }
+  .days { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 10px; counter-reset: d; }
+  .days li { counter-increment: d; display: flex; gap: 14px; align-items: baseline; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
+  .days li::before { content: counter(d); font-family: var(--display); color: var(--accent); font-size: 1.5rem; min-width: 1.2ch; }
+  .days b { display: block; }
+  .days span { color: var(--muted); font-size: .95rem; }
+  .card { background: var(--surface); border: 2px solid var(--accent); border-radius: 12px; padding: 26px 22px; min-width: 0; }
+  .card .btn { max-width: none; }
+  .trust { display: grid; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: .95rem; }
+  .trust li::before { content: "🔒 "; }
+  details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p { margin: 10px 0 0; color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--muted); font-size: .85rem; }
+  footer details { border: 0; padding: 6px 0; }
+  footer summary { font-weight: 600; }
+  #sticky {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--surface); border-top: 1px solid var(--accent);
+    padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+    display: flex; gap: 12px; align-items: center; justify-content: center; transition: transform .2s;
+  }
+  #sticky.off { transform: translateY(110%); }
+  #sticky .btn { width: auto; flex: 1; max-width: 340px; padding: 13px 16px; font-size: 1.05rem; }
+  #sticky .p { font-family: var(--display); font-size: 1.6rem; color: var(--accent); line-height: 1; }
+  @media (prefers-reduced-motion: reduce) { #sticky { transition: none; } }
+</style>
+
+<div class="wrap">
+
+  <!-- 1. LOS 5 PRIMEROS SEGUNDOS: promesa + precio + botón -->
+  <section class="hero" aria-labelledby="h1">
+    <p class="eyebrow">Guía del Método · 7 días</p>
+    <h1 id="h1">Vives en <span class="hl">piloto automático.</span> En 7 días retomas el control.</h1>
+    <p class="lead">Una guía práctica para cambiar tus hábitos y tu disciplina. Un paso por día, sin teoría de relleno.</p>
+    <div class="price-line"><span class="price">$28.67</span><span class="per">pago único · $4.10 por día</span></div>
+    <a class="btn" href="#comprar">Quiero mi guía ahora</a>
+    <p class="micro">Pago seguro con PayPal · Entrega por correo o WhatsApp, como elijas</p>
+  </section>
+
+  <!-- 2. ESPEJO: que se identifiquen -->
+  <section aria-labelledby="h-esp">
+    <h2 id="h-esp">¿Te suena <span class="hl">familiar?</span></h2>
+    <ul class="list">
+      <li>Empiezas el lunes con ganas y el jueves ya lo dejaste.</li>
+      <li>Sabes lo que tienes que hacer. Y aun así lo aplazas.</li>
+      <li>Terminas el día ocupado, pero sin avanzar en lo que importa.</li>
+      <li>Cada año te prometes cambiar, y el año termina igual.</li>
+    </ul>
+    <p><strong>No te falta capacidad. Te falta un sistema.</strong> Eso es lo que te doy en estos 7 días.</p>
+  </section>
+
+  <!-- 3. LO QUE RECIBES -->
+  <section aria-labelledby="h-rec">
+    <h2 id="h-rec">Qué <span class="hl">recibes</span></h2>
+    <ul class="list yes">
+      <li><strong>La Guía del Método</strong> en formato digital, para leer y aplicar desde tu celular.</li>
+      <li><strong>7 días de acción:</strong> un ejercicio corto por día.</li>
+      <li><strong>Un mensaje de bienvenida</strong> para arrancar con ganas, el mismo día de tu compra.</li>
+    </ul>
+    <ol class="days" aria-label="Los 7 días">
+      <li><div><b>Despierta</b><span>Detecta dónde estás actuando sin decidir.</span></div></li>
+      <li><div><b>Elige</b><span>Define lo único que sí importa esta semana.</span></div></li>
+      <li><div><b>Ordena</b><span>Convierte tu día en bloques que se cumplen.</span></div></li>
+      <li><div><b>Elimina</b><span>Corta lo que te roba energía y tiempo.</span></div></li>
+      <li><div><b>Repite</b><span>Crea el hábito mínimo que no negocias.</span></div></li>
+      <li><div><b>Resiste</b><span>Qué hacer el día que no tienes ganas.</span></div></li>
+      <li><div><b>Sostén</b><span>Tu plan para seguir después del día 7.</span></div></li>
+    </ol>
+  </section>
+
+  <!-- 4. COMPRA -->
+  <section id="comprar" aria-labelledby="h-buy">
+    <div class="card">
+      <p class="eyebrow">Guía del Método · Sin Piloto Automático</p>
+      <h2 id="h-buy">Empieza <span class="hl">hoy.</span></h2>
+      <div class="price-line"><span class="price">$28.67</span><span class="per">pago único, sin suscripción</span></div>
+      <!-- PAYPAL: aquí va el botón oficial de PayPal (Smart Button). Al aprobar el pago, redirigir a una página "Elige cómo recibirla" con nombre, correo, WhatsApp y canal. -->
+      <button class="btn" type="button" id="buy">Comprar con PayPal</button>
+      <p class="micro" id="buy-note" role="status" hidden>Vista previa: aquí se conecta tu botón real de PayPal.</p>
+      <ul class="trust">
+        <li>Tu tarjeta o cuenta se escribe solo en PayPal. Esta página nunca la ve.</li>
+        <li>Garantía de 3 días: si no es para ti, te devolvemos tu dinero.</li>
+        <li>Recibes tu guía por correo o WhatsApp, a tu elección.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. OBJECIONES, SOLO LAS 3 QUE FRENAN LA COMPRA -->
+  <section aria-labelledby="h-faq">
+    <h2 id="h-faq">Antes de <span class="hl">decidir</span></h2>
+    <details><summary>¿Cuánto tiempo necesito al día?</summary><p>Pasos cortos. Está pensada para personas con la agenda llena.</p></details>
+    <details><summary>¿Y si no me funciona?</summary><p>Tienes 3 días de garantía. Si no es para ti, escríbenos y te devolvemos tu pago.</p></details>
+    <details><summary>¿Mis datos están seguros?</summary><p>Pagas dentro de PayPal. Tus datos de contacto solo se usan para enviarte tu guía y no se venden.</p></details>
+  </section>
+
+  <!-- 6. CIERRE -->
+  <section aria-labelledby="h-fin">
+    <h2 id="h-fin">Otro año <span class="hl">igual,</span> o 7 días distintos.</h2>
+    <p>Cuesta menos que un almuerzo. Lo que cambia es cómo vives los próximos meses.</p>
+    <a class="btn" href="#comprar">Quiero mi guía ahora</a>
+  </section>
+
+  <footer>
+    <p>© <span id="yr">2026</span> Isaac Echeverria. Todos los derechos reservados. La guía, su contenido, el nombre "Método Sin Piloto Automático" y los materiales son propiedad del autor. Prohibido copiarlos, revenderlos o compartirlos sin autorización.</p>
+    <details id="terminos"><summary>Términos y reembolso</summary>
+      <p>Producto digital de uso personal, pago único. Garantía de 3 días desde la compra: escribe a hola@sinpilotoautomatico.com y te devolvemos tu pago por el mismo medio. Resultados personales: la guía ofrece herramientas y estructura, y el avance depende de tu constancia. No es asesoría médica, psicológica ni financiera.</p>
+    </details>
+    <details id="privacidad"><summary>Privacidad</summary>
+      <p>Pedimos solo tu nombre, correo y, si eliges WhatsApp, tu número, para enviarte la guía y mensajes de seguimiento sobre hábitos y disciplina. Puedes darte de baja cuando quieras. Nunca vemos ni guardamos datos de tarjetas o cuentas: se escriben solo en PayPal. No vendemos tus datos. Ningún sistema es 100 % infalible. Para corregir o borrar tus datos escribe a hola@sinpilotoautomatico.com.</p>
+    </details>
+  </footer>
+</div>
+
+<div id="sticky" class="off" aria-label="Comprar">
+  <span class="p">$28.67</span>
+  <a class="btn" href="#comprar">Quiero mi guía</a>
+</div>
+
+<script>
+  (function () {
+    var sticky = document.getElementById('sticky');
+    var hero = document.querySelector('.hero');
+    var buy = document.getElementById('comprar');
+    var vis = { hero: true, buy: false };
+    function update() { sticky.classList.toggle('off', vis.hero || vis.buy); }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { vis.hero = e[0].isIntersecting; update(); }).observe(hero);
+      new IntersectionObserver(function (e) { vis.buy = e[0].isIntersecting; update(); }).observe(buy);
+    }
+    document.getElementById('buy').addEventListener('click', function () {
+      document.getElementById('buy-note').hidden = false;
+    });
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  })();
+</script>
+
+</body>
+</html>
